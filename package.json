@@ -1,0 +1,15 @@
+{
+  "name": "ksup",
+  "version": "1.0.0",
+  "description": "Корпоративная система управления проектами",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
